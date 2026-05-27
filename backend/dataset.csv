@@ -1,0 +1,81 @@
+candidate_name,resume_skills,experience_years,education,cgpa,projects,internships,certifications,communication_score,role,resume_score,selected
+John Carter,python sql tableau,2,B.Tech,8.7,5,2,3,8,Data Analyst,94,1
+Sophia Miller,react nextjs tailwind,1,MCA,8.4,4,1,2,9,Frontend Developer,91,1
+Daniel Smith,aws docker kubernetes,3,M.Tech,9.1,6,2,4,8,Cloud Engineer,97,1
+Emma Wilson,machine learning deep learning,2,B.Tech,8.8,5,1,3,8,ML Engineer,96,1
+Michael Brown,java spring mysql,2,MCA,8.2,4,2,2,7,Backend Developer,89,1
+Olivia Davis,python flask api,1,B.Sc,8.5,4,1,2,8,Backend Developer,88,1
+William Moore,linux networking cloud,3,B.Tech,8.0,5,2,1,7,Cybersecurity Analyst,90,1
+Ava Taylor,react redux typescript,2,MBA,8.9,5,1,3,9,Frontend Developer,95,1
+James Anderson,selenium junit testing,2,BCA,7.9,4,1,2,8,QA Engineer,87,1
+Charlotte Thomas,python data science sklearn,1,M.Tech,8.6,5,2,2,9,Data Analyst,94,1
+Benjamin Jackson,node express mongodb,2,B.Tech,8.1,4,1,2,7,Full Stack Developer,88,1
+Mia White,tensorflow pytorch ai,3,MCA,9.0,6,2,4,8,ML Engineer,98,1
+Lucas Harris,power bi sql excel,2,B.Sc,8.3,4,1,2,8,Data Analyst,89,1
+Amelia Martin,react firebase javascript,1,BCA,8.5,5,2,3,9,Frontend Developer,94,1
+Henry Thompson,django rest api mysql,2,M.Tech,8.4,4,1,2,7,Backend Developer,90,1
+Evelyn Garcia,python keras tensorflow,2,B.Tech,8.7,5,2,3,8,ML Engineer,96,1
+Alexander Martinez,aws docker kubernetes,1,MCA,8.2,4,1,1,8,Cloud Engineer,87,1
+Harper Robinson,manual testing selenium,2,B.Sc,8.1,5,2,2,7,QA Engineer,89,1
+Matthew Clark,react node mongodb,3,B.Tech,8.9,6,2,4,8,Full Stack Developer,97,1
+Ella Rodriguez,python react sql,1,MBA,8.6,4,1,2,9,Frontend Developer,93,1
+David Lewis,python sql tableau,0,Diploma,5.2,1,0,0,3,Data Analyst,52,0
+Emily Walker,react nextjs tailwind,0,BCA,5.5,1,0,0,4,Frontend Developer,58,0
+Joseph Hall,aws docker kubernetes,1,B.Sc,4.8,0,0,0,3,Cloud Engineer,49,0
+Scarlett Allen,machine learning deep learning,0,Diploma,5.1,1,0,0,2,ML Engineer,53,0
+Samuel Young,java spring mysql,1,B.Tech,5.7,1,0,0,4,Backend Developer,61,0
+Grace Hernandez,python flask api,0,BCA,4.9,0,0,0,3,Backend Developer,46,0
+Christopher King,linux networking cloud,1,Diploma,5.4,1,0,0,5,Cybersecurity Analyst,59,0
+Chloe Wright,react redux typescript,0,B.Sc,5.0,0,0,0,2,Frontend Developer,44,0
+Andrew Lopez,selenium junit testing,1,BCA,4.7,1,0,0,3,QA Engineer,51,0
+Lily Hill,python data science sklearn,0,Diploma,5.3,1,0,0,4,Data Analyst,57,0
+Joshua Scott,node express mongodb,1,B.Tech,4.8,0,0,0,3,Full Stack Developer,48,0
+Hannah Green,tensorflow pytorch ai,0,B.Sc,5.5,1,0,0,2,ML Engineer,56,0
+Ryan Adams,power bi sql excel,1,Diploma,5.2,1,0,0,5,Data Analyst,60,0
+Zoe Baker,react firebase javascript,0,BCA,4.9,0,0,0,3,Frontend Developer,47,0
+Nathan Nelson,django rest api mysql,1,B.Sc,5.4,1,0,0,4,Backend Developer,58,0
+Aria Carter,python keras tensorflow,0,Diploma,5.1,0,0,0,2,ML Engineer,50,0
+Gabriel Mitchell,aws docker kubernetes,1,B.Tech,4.6,1,0,0,3,Cloud Engineer,52,0
+Layla Perez,manual testing selenium,0,BCA,5.0,0,0,0,2,QA Engineer,45,0
+Jack Roberts,react node mongodb,1,Diploma,5.6,1,0,0,4,Full Stack Developer,63,0
+Victoria Turner,python react sql,0,B.Sc,4.8,0,0,0,3,Frontend Developer,49,0
+Ethan Cooper,python django sql,3,M.Tech,8.9,5,2,4,9,Backend Developer,97,1
+Madison Reed,react tailwind javascript,2,B.Tech,8.3,4,1,2,8,Frontend Developer,91,1
+Logan Perry,aws linux docker,3,MCA,8.7,5,2,3,8,Cloud Engineer,95,1
+Abigail Flores,data science tableau python,2,B.Sc,8.5,5,1,2,8,Data Analyst,93,1
+Jacob Barnes,java springboot mysql,2,B.Tech,8.1,4,2,2,7,Backend Developer,89,1
+Emily Foster,cybersecurity linux kali,2,M.Tech,8.8,5,1,3,9,Cybersecurity Analyst,95,1
+Carter Hughes,react node express,1,BCA,8.0,4,1,1,8,Full Stack Developer,88,1
+Sofia Jenkins,machine learning tensorflow,2,MCA,8.6,5,2,3,8,ML Engineer,96,1
+Julian Powell,selenium automation testing,1,B.Sc,8.2,4,1,2,7,QA Engineer,87,1
+Grace Simmons,python pandas sklearn,2,M.Tech,8.9,5,2,3,9,Data Analyst,96,1
+Noah Bryant,node mongodb express,2,B.Tech,8.1,4,1,2,8,Backend Developer,89,1
+Avery Patterson,react firebase css,1,BCA,8.4,5,1,2,9,Frontend Developer,92,1
+Levi Ramirez,docker kubernetes aws,3,M.Tech,9.0,6,2,4,8,Cloud Engineer,98,1
+Camila Butler,deep learning pytorch,2,B.Tech,8.7,5,2,3,8,ML Engineer,95,1
+Isaac Coleman,manual testing jira,2,B.Sc,8.3,4,1,2,7,QA Engineer,88,1
+Natalie Jenkins,python flask mysql,1,MCA,8.6,4,2,2,8,Backend Developer,91,1
+Aaron Murphy,linux cloud security,2,B.Tech,8.4,5,1,2,8,Cybersecurity Analyst,93,1
+Bella Sanders,react redux api,1,MBA,8.8,5,2,3,9,Frontend Developer,95,1
+Hunter Price,python sql excel,2,B.Sc,8.1,4,1,2,8,Data Analyst,89,1
+Claire Bennett,tensorflow ai python,3,M.Tech,9.1,6,2,4,9,ML Engineer,98,1
+Kevin Brooks,html css javascript,0,Diploma,5.1,1,0,0,3,Frontend Developer,54,0
+Lucy Howard,python basic sql,0,BCA,5.5,1,0,0,4,Data Analyst,57,0
+Brandon Cox,java mysql,1,B.Sc,4.9,0,0,0,3,Backend Developer,49,0
+Hannah Ward,react css,0,Diploma,5.2,1,0,0,4,Frontend Developer,56,0
+Justin Gray,linux networking,1,B.Tech,5.8,1,0,0,5,Cybersecurity Analyst,62,0
+Samantha Diaz,machine learning,0,BCA,4.8,0,0,0,3,ML Engineer,48,0
+Tyler James,selenium testing,1,Diploma,5.0,1,0,0,4,QA Engineer,55,0
+Brooklyn Watson,node express,0,B.Sc,5.4,1,0,0,4,Full Stack Developer,59,0
+Jason Kelly,power bi excel,1,Diploma,5.3,1,0,0,5,Data Analyst,60,0
+Paisley Sanders,python flask,0,BCA,4.7,0,0,0,3,Backend Developer,47,0
+Christian Ross,aws cloud,1,B.Sc,5.5,1,0,0,4,Cloud Engineer,58,0
+Savannah Long,deep learning python,0,Diploma,5.2,1,0,0,3,ML Engineer,53,0
+Jonathan Myers,manual testing,1,BCA,4.9,0,0,0,4,QA Engineer,50,0
+Ruby Foster,react javascript,0,B.Sc,5.1,1,0,0,3,Frontend Developer,54,0
+Charles Powell,python sql,1,Diploma,5.4,1,0,0,5,Data Analyst,61,0
+Mila Richardson,java spring,0,BCA,4.8,0,0,0,3,Backend Developer,48,0
+Thomas Peterson,cybersecurity kali,1,B.Sc,5.6,1,0,0,5,Cybersecurity Analyst,63,0
+Ariana Coleman,node mongodb,0,Diploma,5.0,0,0,0,3,Full Stack Developer,49,0
+Zachary Butler,tensorflow ai,1,BCA,5.3,1,0,0,4,ML Engineer,58,0
+Penelope Jenkins,python html css,0,B.Sc,4.9,0,0,0,3,Frontend Developer,47,0
